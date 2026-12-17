@@ -218,6 +218,8 @@
   "model:ministral314b2512",
   "model:ministral33b2512",
   "model:ministral38b2512",
+  "model:mistral5flash",
+  "model:mistral5nano",
   "model:mistrallarge",
   "model:mistrallarge2407",
   "model:mistrallarge32512",
@@ -329,7 +331,7 @@
   "model:switchyard",
   "model:voxtralsmall24b2507"
  ],
- "heartbeat": "2026-11-22T10:04:20+00:00",
+ "heartbeat": "2026-12-17T16:44:08+00:00",
  "seeded_sources": [
   "openrouter",
   "tracker"
